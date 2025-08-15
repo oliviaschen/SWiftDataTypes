@@ -1,0 +1,32 @@
+print("Hello, World!")
+// Comment
+print("Olivia")
+print("14 🌉")
+print("Olivia Chen")
+
+var favoriteColor = "light-blue"
+print(favoriteColor)
+var pet = "Pinocchio"
+print (pet)
+var friend = "Mona"
+print(friend)
+var goal = "Play Camille Saint Saens Concerto No.3"
+print(goal)
+var hobby = "running"
+print(hobby)
+var first = "Karlie"
+var last = "Kloss"
+print ("\(first)\(last)")
+print ("\(last)\(first)")
+print ("\(last) \(first) \(last) \(first)")
+print ("\(first) \(last) loves Kode with \(last)y!!!")
+let scholarName = "Olivia"
+let cityBornIn = "Redwood City"
+let age = 14
+var myFavoriteColor = "light blue"
+print ("My name is \(scholarName) I was born in \(cityBornIn) and I am \(age) years old.")
+print ("My favorite color is \(myFavoriteColor) 🩵.")
+let birthday = "September 18"
+print ("My birthday is very soon, it's on \(birthday).")
+var numberOfCitiesLivedIn : string
+print ("I have lived in \(numberOfCitiesLivedIn) cities.")
